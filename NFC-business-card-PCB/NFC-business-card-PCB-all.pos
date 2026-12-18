@@ -1,0 +1,10 @@
+### Footprint positions - created on 2026-12-18T07:50:38 ###
+### Printed by KiCad version 10.0.9
+## Unit = mm, Angle = deg.
+## Side : All
+# Ref     Val             Package                                    PosX       PosY       Rot  Side
+C1        220n            C_0603_1608Metric                      133.5000   -52.7750   90.0000  top
+D1        LED             LED_0805_2012Metric                    137.3200   -54.9450    0.0000  top
+R1        47              R_0603_1608Metric                      134.1750   -58.5000    0.0000  top
+U1        NT3H2111W0FHKH  NXP_SOT902-3_XQFN-8_1.6x1.6mm_P0.5mm   142.9000   -55.0000    0.0000  top
+## End
